@@ -26,7 +26,7 @@ const welcomeDone=new Promise(resolve=>{
  function greet(){
   if(done)return
   const message=document.createElement('p')
-  message.textContent='Ah, a visitor! Come on in, have a look around.'
+  message.textContent='Hello, visitor! An adventure awaits...'
   bubble.replaceChildren(message)
   later(3000,finish)
  }
