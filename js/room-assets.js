@@ -1,0 +1,3 @@
+const images={"home": "assets/rooms/home.webp", "easel": "assets/rooms/easel.webp", "book": "assets/rooms/book.webp", "desk": "assets/rooms/desk.webp", "arch": "assets/rooms/arch.webp", "hpc": "assets/rooms/hpc.webp", "cluster": "assets/rooms/cluster.webp", "ml": "assets/rooms/ml.webp", "selector": "assets/rooms/selector.webp", "footers": "assets/rooms/footers.webp", "icons": "assets/rooms/icons.webp", "board": "assets/rooms/board.webp", "devices": "assets/rooms/devices.webp", "banner": "assets/rooms/banner.webp", "exit": "assets/rooms/exit.webp"};
+
+if(window.frameElement?.hasAttribute('srcdoc') && parent.localGrove) images.icons=parent.localGrove.icons
